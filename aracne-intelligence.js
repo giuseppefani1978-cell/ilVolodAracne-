@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const VERSION = "1.1.11";
+  const VERSION = "1.1.12";
 
   const LANGS = [
     "it",
@@ -1211,7 +1211,7 @@
     if(aspect==="sources")return formatTerritorySources(territory,language);
     if(aspect){
       const value=territoryLocalized(territory,aspect,language);
-      if(value)return (labels[aspect]||"Info")+":\n"+value;
+      if(value)return (labels[aspect]||"Info")+":\n"+value+"\n\n"+formatTerritorySources(territory,language);
       return noVerifiedAspect(aspect,language);
     }
     const summary=territoryLocalized(territory,"summary",language);

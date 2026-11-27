@@ -1,0 +1,10 @@
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const root=path.resolve(__dirname,'..');
+const context=vm.createContext({window:{},document:{querySelector:()=>null,getElementById:()=>null,querySelectorAll:()=>[]},console:{info(){},warn(){}},setTimeout,clearTimeout});
+for(const file of ['aracne-knowledge.js','aracne-intelligence.js'])vm.runInContext(fs.readFileSync(path.join(root,file),'utf8'),context);
+const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const places=JSON.parse(html.match(/const poiData = (\[.*?\]);/s)[1]);
+let language='fr',routeCalls=0;
+const engine=context.window.AracneIntelligence;
+engine.connect({getLanguage:()=>language,getVoiceLanguage:()=>language,getPlaces:()=>places,createRouteFromText:async()=>{routeCalls++;return {ok:true,selected:[]}}});
+(async()=>{const results=[];for(const [lang,input] of [['fr',"Raconte-moi l'histoire de Otranto"],['it','Raccontami la storia di Otranto'],['en','Tell me the history of Otranto'],['es','Cuéntame la historia de Otranto']]){language=lang;engine.resetContext();const r=await engine.execute(input);const sources=context.window.AracneKnowledgeBase.territorySourcesFor('otranto');const pass=sources.some(s=>s.url&&r.text.includes(s.url))&&r.text.includes('1480');results.push({lang,input,expected:'Histoire mentionnant 1480 et URL du territoire Otranto',sources,text:r.text,pass});}console.log(JSON.stringify({passed:results.filter(x=>x.pass).length,total:results.length,results},null,2));process.exitCode=results.every(x=>x.pass)?0:1;})();

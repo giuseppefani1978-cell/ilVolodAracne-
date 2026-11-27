@@ -1,0 +1,10 @@
+# Passage du 27 novembre 2026
+Base cumulative : 6a1750810b09fb9eae4eef651dc9cace693d5bad, branche answer-sources du 20 novembre. Rapports du 31 octobre et du 20 novembre relus. Main vérifié au commit 47be31086bcbbf19391e8fdef9ce2416885a6ac4. HTML public vérifié ce jour : intelligence 1.1.9 et knowledge 1.0.0 ; intent-v130 non référencé. Pas de vérification navigateur ou téléphone.
+
+Défaut reproduit : les réponses générales sur Otranto contiennent les sources, mais demander explicitement son histoire emprunte un retour anticipé sans référence. La branche aspect du formateur territorial joint désormais les sources du territoire lorsqu'une information existe ; l'abstention sur information absente reste inchangée. Version proposée 1.1.12 et URL de script préparée. Aucun déploiement, aucune écriture dans main ou données de production.
+
+Test nouveau : quatre questions FR/IT/EN/ES exécutées avec le moteur et le corpus réels, DOM minimal. Attente : mention de 1480 et présence d'au moins une URL exactement issue de territorySourcesFor('otranto'). Avant 0/4, après 4/4 sur le même jeu. Résultats complets et références stockés dans weekly-theme-before/after-2026-11-27.json. Commande : node tests/weekly-theme-sources.cjs.
+
+Régressions : weekly-answer-regression 8/8, weekly-place-regression 50/50, deployment-intent 18/18, weekly-intent-regression 16/16 (module inactif). Syntaxe Node valide. Résultats datés joints. Les suites sont distinctes ; ne pas assimiler ces scores à une exactitude générale du RAG.
+
+Limites : URLs reprises du corpus sans contrôle d'actualité externe ; citation au niveau du territoire, pas attribution phrase par phrase. Le test de réponse historique ne constitue pas une nouvelle vérification factuelle. Pas de mesure exploitable de latence ou de coût monétaire ; aucun appel LLM dans ces tests. La clarification hors périmètre reste générique. Priorité suivante : améliorer les attentes d'abstention et les citations des réponses sur un POI précis, puis contrôler les sources externes concernées.

@@ -1,0 +1,70 @@
+{
+  "passed": 0,
+  "total": 4,
+  "results": [
+    {
+      "lang": "fr",
+      "input": "Raconte-moi l'histoire de Otranto",
+      "expected": "Histoire mentionnant 1480 et URL du territoire Otranto",
+      "sources": [
+        {
+          "id": "italia-otranto-city",
+          "title": "Otranto",
+          "publisher": "Italia.it",
+          "type": "official-tourism",
+          "url": "https://www.italia.it/en/puglia/otranto"
+        }
+      ],
+      "text": "À propos de Otranto\nHistoire:\nL’épisode le plus traumatique de l’histoire de la ville fut le siège ottoman de 1480 et la mort des huit cents Martyrs, dont la mémoire est conservée dans la cathédrale. La reconstruction défensive qui suivit marqua profondément le château aragonais.",
+      "pass": false
+    },
+    {
+      "lang": "it",
+      "input": "Raccontami la storia di Otranto",
+      "expected": "Histoire mentionnant 1480 et URL du territoire Otranto",
+      "sources": [
+        {
+          "id": "italia-otranto-city",
+          "title": "Otranto",
+          "publisher": "Italia.it",
+          "type": "official-tourism",
+          "url": "https://www.italia.it/en/puglia/otranto"
+        }
+      ],
+      "text": "Su Otranto\nStoria:\nL’episodio più traumatico della storia cittadina fu l’assedio ottomano del 1480 e la successiva uccisione degli Ottocento Martiri, la cui memoria è custodita nella Cattedrale. La ricostruzione difensiva successiva segnò profondamente il Castello aragonese.",
+      "pass": false
+    },
+    {
+      "lang": "en",
+      "input": "Tell me the history of Otranto",
+      "expected": "Histoire mentionnant 1480 et URL du territoire Otranto",
+      "sources": [
+        {
+          "id": "italia-otranto-city",
+          "title": "Otranto",
+          "publisher": "Italia.it",
+          "type": "official-tourism",
+          "url": "https://www.italia.it/en/puglia/otranto"
+        }
+      ],
+      "text": "About Otranto\nHistory:\nThe most traumatic episode in the town’s history was the Ottoman siege of 1480 and the killing of the Eight Hundred Martyrs, whose memory is preserved in the cathedral. The defensive rebuilding that followed strongly shaped the Aragonese Castle.",
+      "pass": false
+    },
+    {
+      "lang": "es",
+      "input": "Cuéntame la historia de Otranto",
+      "expected": "Histoire mentionnant 1480 et URL du territoire Otranto",
+      "sources": [
+        {
+          "id": "italia-otranto-city",
+          "title": "Otranto",
+          "publisher": "Italia.it",
+          "type": "official-tourism",
+          "url": "https://www.italia.it/en/puglia/otranto"
+        }
+      ],
+      "text": "Sobre Otranto\nHistoria:\nEl episodio más traumático de la historia de la ciudad fue el asedio otomano de 1480 y la muerte de los Ochocientos Mártires, cuya memoria se conserva en la catedral. La reconstrucción defensiva posterior marcó profundamente el Castillo Aragonés.",
+      "pass": false
+    }
+  ]
+}

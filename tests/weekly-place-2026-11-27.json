@@ -1,0 +1,601 @@
+{
+  "passed": 50,
+  "total": 50,
+  "metric": "Exactitude des objets explicitement reconnus, pas qualité de réponse",
+  "results": [
+    {
+      "id": "place-01",
+      "mode": "pwa",
+      "input": "Que voir à Castrocaro ?",
+      "expected": [],
+      "actual": [],
+      "ms": 11.20819800000001,
+      "pass": true
+    },
+    {
+      "id": "place-02",
+      "mode": "pwa",
+      "input": "Cosa vedere a Castrocaro?",
+      "expected": [],
+      "actual": [],
+      "ms": 4.978948000000003,
+      "pass": true
+    },
+    {
+      "id": "place-03",
+      "mode": "pwa",
+      "input": "What can I see in Castrocaro?",
+      "expected": [],
+      "actual": [],
+      "ms": 3.563305999999997,
+      "pass": true
+    },
+    {
+      "id": "place-04",
+      "mode": "pwa",
+      "input": "Qué ver en Castrocaro?",
+      "expected": [],
+      "actual": [],
+      "ms": 4.143572000000006,
+      "pass": true
+    },
+    {
+      "id": "place-05",
+      "mode": "pwa",
+      "input": "Where can I buy ripe fruit?",
+      "expected": [],
+      "actual": [],
+      "ms": 2.950338000000002,
+      "pass": true
+    },
+    {
+      "id": "place-06",
+      "mode": "pwa",
+      "input": "Parle-moi de la gastronomie",
+      "expected": [],
+      "actual": [],
+      "ms": 4.713757000000001,
+      "pass": true
+    },
+    {
+      "id": "place-07",
+      "mode": "pwa",
+      "input": "Parlami di Lecce",
+      "expected": [
+        "lecce"
+      ],
+      "actual": [
+        "lecce"
+      ],
+      "ms": 4.250123000000002,
+      "pass": true
+    },
+    {
+      "id": "place-08",
+      "mode": "pwa",
+      "input": "Que voir à Lecce ?",
+      "expected": [
+        "lecce"
+      ],
+      "actual": [
+        "lecce"
+      ],
+      "ms": 2.9912609999999944,
+      "pass": true
+    },
+    {
+      "id": "place-09",
+      "mode": "pwa",
+      "input": "Tell me about Otranto",
+      "expected": [
+        "otranto"
+      ],
+      "actual": [
+        "otranto"
+      ],
+      "ms": 2.6262260000000026,
+      "pass": true
+    },
+    {
+      "id": "place-10",
+      "mode": "pwa",
+      "input": "Háblame de Otranto",
+      "expected": [
+        "otranto"
+      ],
+      "actual": [
+        "otranto"
+      ],
+      "ms": 2.7251839999999987,
+      "pass": true
+    },
+    {
+      "id": "place-11",
+      "mode": "pwa",
+      "input": "Parle-moi de Lecce, sans parcours",
+      "expected": [
+        "lecce"
+      ],
+      "actual": [
+        "lecce"
+      ],
+      "ms": 2.693444999999997,
+      "pass": true
+    },
+    {
+      "id": "place-12",
+      "mode": "pwa",
+      "input": "Parlami di Otranto, senza percorso",
+      "expected": [
+        "otranto"
+      ],
+      "actual": [
+        "otranto"
+      ],
+      "ms": 2.5509600000000034,
+      "pass": true
+    },
+    {
+      "id": "place-13",
+      "mode": "pwa",
+      "input": "Tell me about Lecce; no route",
+      "expected": [
+        "lecce"
+      ],
+      "actual": [
+        "lecce"
+      ],
+      "ms": 2.0055119999999818,
+      "pass": true
+    },
+    {
+      "id": "place-14",
+      "mode": "pwa",
+      "input": "Háblame de Lecce, sin ruta",
+      "expected": [
+        "lecce"
+      ],
+      "actual": [
+        "lecce"
+      ],
+      "ms": 2.186031999999983,
+      "pass": true
+    },
+    {
+      "id": "place-15",
+      "mode": "pwa",
+      "input": "Que voir entre Lecce-Otranto ?",
+      "expected": [
+        "lecce",
+        "otranto"
+      ],
+      "actual": [
+        "lecce",
+        "otranto"
+      ],
+      "ms": 3.0689780000000155,
+      "pass": true
+    },
+    {
+      "id": "place-16",
+      "mode": "pwa",
+      "input": "Cosa vedere tra Lecce-Otranto?",
+      "expected": [
+        "lecce",
+        "otranto"
+      ],
+      "actual": [
+        "lecce",
+        "otranto"
+      ],
+      "ms": 3.2004770000000065,
+      "pass": true
+    },
+    {
+      "id": "place-17",
+      "mode": "pwa",
+      "input": "What to see between Lecce-Otranto?",
+      "expected": [
+        "lecce",
+        "otranto"
+      ],
+      "actual": [
+        "lecce",
+        "otranto"
+      ],
+      "ms": 2.6122609999999895,
+      "pass": true
+    },
+    {
+      "id": "place-18",
+      "mode": "pwa",
+      "input": "Qué ver entre Lecce-Otranto?",
+      "expected": [
+        "lecce",
+        "otranto"
+      ],
+      "actual": [
+        "lecce",
+        "otranto"
+      ],
+      "ms": 2.47777499999998,
+      "pass": true
+    },
+    {
+      "id": "place-19",
+      "mode": "pwa",
+      "input": "Je cherche un espace verde",
+      "expected": [],
+      "actual": [],
+      "ms": 2.5593540000000132,
+      "pass": true
+    },
+    {
+      "id": "place-20",
+      "mode": "pwa",
+      "input": "Vorrei stare nel verde",
+      "expected": [],
+      "actual": [],
+      "ms": 2.820650999999998,
+      "pass": true
+    },
+    {
+      "id": "place-21",
+      "mode": "pwa",
+      "input": "Quiero un lugar alto",
+      "expected": [],
+      "actual": [],
+      "ms": 2.3527850000000115,
+      "pass": true
+    },
+    {
+      "id": "place-22",
+      "mode": "pwa",
+      "input": "Tell me about Torre di Ripe",
+      "expected": [
+        "ripe"
+      ],
+      "actual": [
+        "ripe"
+      ],
+      "ms": 2.1175460000000044,
+      "pass": true
+    },
+    {
+      "id": "place-23",
+      "mode": "pwa",
+      "input": "Parle-moi de Torre di Ripe",
+      "expected": [
+        "ripe"
+      ],
+      "actual": [
+        "ripe"
+      ],
+      "ms": 1.9178519999999821,
+      "pass": true
+    },
+    {
+      "id": "place-24",
+      "mode": "pwa",
+      "input": "Parlami di Torre di Ripe",
+      "expected": [
+        "ripe"
+      ],
+      "actual": [
+        "ripe"
+      ],
+      "ms": 2.2545690000000036,
+      "pass": true
+    },
+    {
+      "id": "place-25",
+      "mode": "pwa",
+      "input": "Háblame de Torre di Ripe",
+      "expected": [
+        "ripe"
+      ],
+      "actual": [
+        "ripe"
+      ],
+      "ms": 3.2838739999999973,
+      "pass": true
+    },
+    {
+      "id": "place-01",
+      "mode": "fallback",
+      "input": "Que voir à Castrocaro ?",
+      "expected": [],
+      "actual": [],
+      "ms": 3.7239499999999737,
+      "pass": true
+    },
+    {
+      "id": "place-02",
+      "mode": "fallback",
+      "input": "Cosa vedere a Castrocaro?",
+      "expected": [],
+      "actual": [],
+      "ms": 2.9007990000000063,
+      "pass": true
+    },
+    {
+      "id": "place-03",
+      "mode": "fallback",
+      "input": "What can I see in Castrocaro?",
+      "expected": [],
+      "actual": [],
+      "ms": 2.6839899999999943,
+      "pass": true
+    },
+    {
+      "id": "place-04",
+      "mode": "fallback",
+      "input": "Qué ver en Castrocaro?",
+      "expected": [],
+      "actual": [],
+      "ms": 3.0525240000000053,
+      "pass": true
+    },
+    {
+      "id": "place-05",
+      "mode": "fallback",
+      "input": "Where can I buy ripe fruit?",
+      "expected": [],
+      "actual": [],
+      "ms": 2.1190579999999954,
+      "pass": true
+    },
+    {
+      "id": "place-06",
+      "mode": "fallback",
+      "input": "Parle-moi de la gastronomie",
+      "expected": [],
+      "actual": [],
+      "ms": 2.3574870000000203,
+      "pass": true
+    },
+    {
+      "id": "place-07",
+      "mode": "fallback",
+      "input": "Parlami di Lecce",
+      "expected": [
+        "lecce"
+      ],
+      "actual": [
+        "lecce"
+      ],
+      "ms": 2.722717000000017,
+      "pass": true
+    },
+    {
+      "id": "place-08",
+      "mode": "fallback",
+      "input": "Que voir à Lecce ?",
+      "expected": [
+        "lecce"
+      ],
+      "actual": [
+        "lecce"
+      ],
+      "ms": 2.344313999999997,
+      "pass": true
+    },
+    {
+      "id": "place-09",
+      "mode": "fallback",
+      "input": "Tell me about Otranto",
+      "expected": [
+        "otranto"
+      ],
+      "actual": [
+        "otranto"
+      ],
+      "ms": 2.358604999999983,
+      "pass": true
+    },
+    {
+      "id": "place-10",
+      "mode": "fallback",
+      "input": "Háblame de Otranto",
+      "expected": [
+        "otranto"
+      ],
+      "actual": [
+        "otranto"
+      ],
+      "ms": 2.483897000000013,
+      "pass": true
+    },
+    {
+      "id": "place-11",
+      "mode": "fallback",
+      "input": "Parle-moi de Lecce, sans parcours",
+      "expected": [
+        "lecce"
+      ],
+      "actual": [
+        "lecce"
+      ],
+      "ms": 2.4596019999999896,
+      "pass": true
+    },
+    {
+      "id": "place-12",
+      "mode": "fallback",
+      "input": "Parlami di Otranto, senza percorso",
+      "expected": [
+        "otranto"
+      ],
+      "actual": [
+        "otranto"
+      ],
+      "ms": 2.5676330000000007,
+      "pass": true
+    },
+    {
+      "id": "place-13",
+      "mode": "fallback",
+      "input": "Tell me about Lecce; no route",
+      "expected": [
+        "lecce"
+      ],
+      "actual": [
+        "lecce"
+      ],
+      "ms": 2.1481159999999875,
+      "pass": true
+    },
+    {
+      "id": "place-14",
+      "mode": "fallback",
+      "input": "Háblame de Lecce, sin ruta",
+      "expected": [
+        "lecce"
+      ],
+      "actual": [
+        "lecce"
+      ],
+      "ms": 2.157995999999997,
+      "pass": true
+    },
+    {
+      "id": "place-15",
+      "mode": "fallback",
+      "input": "Que voir entre Lecce-Otranto ?",
+      "expected": [
+        "lecce",
+        "otranto"
+      ],
+      "actual": [
+        "lecce",
+        "otranto"
+      ],
+      "ms": 2.411354999999986,
+      "pass": true
+    },
+    {
+      "id": "place-16",
+      "mode": "fallback",
+      "input": "Cosa vedere tra Lecce-Otranto?",
+      "expected": [
+        "lecce",
+        "otranto"
+      ],
+      "actual": [
+        "lecce",
+        "otranto"
+      ],
+      "ms": 2.3114789999999914,
+      "pass": true
+    },
+    {
+      "id": "place-17",
+      "mode": "fallback",
+      "input": "What to see between Lecce-Otranto?",
+      "expected": [
+        "lecce",
+        "otranto"
+      ],
+      "actual": [
+        "lecce",
+        "otranto"
+      ],
+      "ms": 2.6194870000000208,
+      "pass": true
+    },
+    {
+      "id": "place-18",
+      "mode": "fallback",
+      "input": "Qué ver entre Lecce-Otranto?",
+      "expected": [
+        "lecce",
+        "otranto"
+      ],
+      "actual": [
+        "lecce",
+        "otranto"
+      ],
+      "ms": 2.5065930000000094,
+      "pass": true
+    },
+    {
+      "id": "place-19",
+      "mode": "fallback",
+      "input": "Je cherche un espace verde",
+      "expected": [],
+      "actual": [],
+      "ms": 2.1523949999999843,
+      "pass": true
+    },
+    {
+      "id": "place-20",
+      "mode": "fallback",
+      "input": "Vorrei stare nel verde",
+      "expected": [],
+      "actual": [],
+      "ms": 2.310656999999992,
+      "pass": true
+    },
+    {
+      "id": "place-21",
+      "mode": "fallback",
+      "input": "Quiero un lugar alto",
+      "expected": [],
+      "actual": [],
+      "ms": 3.5712549999999794,
+      "pass": true
+    },
+    {
+      "id": "place-22",
+      "mode": "fallback",
+      "input": "Tell me about Torre di Ripe",
+      "expected": [
+        "ripe"
+      ],
+      "actual": [
+        "ripe"
+      ],
+      "ms": 2.5167749999999955,
+      "pass": true
+    },
+    {
+      "id": "place-23",
+      "mode": "fallback",
+      "input": "Parle-moi de Torre di Ripe",
+      "expected": [
+        "ripe"
+      ],
+      "actual": [
+        "ripe"
+      ],
+      "ms": 1.9920180000000016,
+      "pass": true
+    },
+    {
+      "id": "place-24",
+      "mode": "fallback",
+      "input": "Parlami di Torre di Ripe",
+      "expected": [
+        "ripe"
+      ],
+      "actual": [
+        "ripe"
+      ],
+      "ms": 2.186903000000001,
+      "pass": true
+    },
+    {
+      "id": "place-25",
+      "mode": "fallback",
+      "input": "Háblame de Torre di Ripe",
+      "expected": [
+        "ripe"
+      ],
+      "actual": [
+        "ripe"
+      ],
+      "ms": 2.465490999999986,
+      "pass": true
+    }
+  ]
+}
