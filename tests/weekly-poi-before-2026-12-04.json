@@ -1,0 +1,70 @@
+{
+  "passed": 0,
+  "total": 4,
+  "results": [
+    {
+      "lang": "fr",
+      "input": "Parle-moi de Grotta della Zinzulusa",
+      "expected": "Réponse sur Zinzulusa avec URL de sa fiche",
+      "sources": [
+        {
+          "id": "visit-zinzulusa",
+          "title": "Grotta Zinzulusa",
+          "publisher": "Visit Puglia",
+          "type": "curated-tourism",
+          "url": "https://visit.puglia.it/en/zinzulusa-cave"
+        }
+      ],
+      "text": "À propos de Grotta della Zinzulusa\nLa Grotta Zinzulusa, près de Castro, est une cavité karstique de la côte adriatique du Salento, connue pour ses concrétions suspendues et ses espaces souterrains riches en eau.\n\nConnue localement depuis des siècles, elle fut documentée en 1793 et ouverte au public en 1957 après des études et des explorations.",
+      "pass": false
+    },
+    {
+      "lang": "it",
+      "input": "Parlami di Grotta della Zinzulusa",
+      "expected": "Réponse sur Zinzulusa avec URL de sa fiche",
+      "sources": [
+        {
+          "id": "visit-zinzulusa",
+          "title": "Grotta Zinzulusa",
+          "publisher": "Visit Puglia",
+          "type": "curated-tourism",
+          "url": "https://visit.puglia.it/en/zinzulusa-cave"
+        }
+      ],
+      "text": "Su Grotta della Zinzulusa\nLa Grotta Zinzulusa, presso Castro, è una cavità carsica della costa adriatica salentina, nota per le concrezioni che pendono dalla volta e per gli ambienti sotterranei ricchi d’acqua.\n\nConosciuta localmente da secoli, fu documentata nel 1793 e aperta al pubblico nel 1957 dopo studi ed esplorazioni.",
+      "pass": false
+    },
+    {
+      "lang": "en",
+      "input": "Tell me about Grotta della Zinzulusa",
+      "expected": "Réponse sur Zinzulusa avec URL de sa fiche",
+      "sources": [
+        {
+          "id": "visit-zinzulusa",
+          "title": "Grotta Zinzulusa",
+          "publisher": "Visit Puglia",
+          "type": "curated-tourism",
+          "url": "https://visit.puglia.it/en/zinzulusa-cave"
+        }
+      ],
+      "text": "About Grotta della Zinzulusa\nGrotta Zinzulusa, near Castro, is a karst cave on Salento’s Adriatic coast, known for its hanging formations and water-rich underground chambers.\n\nKnown locally for centuries, it was documented in 1793 and opened to the public in 1957 after study and exploration.",
+      "pass": false
+    },
+    {
+      "lang": "es",
+      "input": "Háblame de Grotta della Zinzulusa",
+      "expected": "Réponse sur Zinzulusa avec URL de sa fiche",
+      "sources": [
+        {
+          "id": "visit-zinzulusa",
+          "title": "Grotta Zinzulusa",
+          "publisher": "Visit Puglia",
+          "type": "curated-tourism",
+          "url": "https://visit.puglia.it/en/zinzulusa-cave"
+        }
+      ],
+      "text": "Sobre Grotta della Zinzulusa\nLa Grotta Zinzulusa, cerca de Castro, es una cueva kárstica de la costa adriática del Salento, conocida por sus formaciones colgantes y sus espacios subterráneos ricos en agua.\n\nConocida localmente desde hace siglos, fue documentada en 1793 y abierta al público en 1957 tras estudios y exploraciones.",
+      "pass": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const root=path.resolve(__dirname,'..');
+const context=vm.createContext({window:{},document:{querySelector:()=>null,getElementById:()=>null,querySelectorAll:()=>[]},console:{info(){},warn(){}},setTimeout,clearTimeout});
+for(const file of ['aracne-knowledge.js','aracne-intelligence.js'])vm.runInContext(fs.readFileSync(path.join(root,file),'utf8'),context);
+const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const places=JSON.parse(html.match(/const poiData = (\[.*?\]);/s)[1]);
+let language='fr',routeCalls=0;
+const engine=context.window.AracneIntelligence;
+engine.connect({getLanguage:()=>language,getVoiceLanguage:()=>language,getPlaces:()=>places,createRouteFromText:async()=>{routeCalls++;return {ok:true,selected:[]}}});
+(async()=>{const results=[];for(const [lang,prefix] of [['fr','Parle-moi de'],['it','Parlami di'],['en','Tell me about'],['es','Háblame de']]){language=lang;engine.resetContext();const input=prefix+' Grotta della Zinzulusa';const r=await engine.execute(input);const sources=context.window.AracneKnowledgeBase.sourcesFor('zinzulusa');results.push({lang,input,expected:'Réponse sur Zinzulusa avec URL de sa fiche',sources,text:r.text,pass:sources.some(s=>s.url&&r.text.includes(s.url))});}console.log(JSON.stringify({passed:results.filter(x=>x.pass).length,total:results.length,results},null,2));process.exitCode=results.every(x=>x.pass)?0:1;})();

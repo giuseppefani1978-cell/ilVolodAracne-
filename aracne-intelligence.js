@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const VERSION = "1.1.12";
+  const VERSION = "1.1.13";
 
   const LANGS = [
     "it",
@@ -1441,7 +1441,7 @@
     return labels.sources+":\n"+sources.slice(0,4).map(function(source){
       const label=source.publisher||source.title||source.id;
       const suffix=(source.title&&source.publisher)?" — "+source.title:"";
-      return "• "+label+suffix;
+      return "• "+label+suffix+(/^https?:\/\//.test(source.url||"")?" — "+source.url:"");
     }).join("\n");
   }
 
@@ -1459,7 +1459,7 @@
     if(aspect==="sources")return formatKnowledgeSources(place,language);
     if(aspect){
       const value=localizedKnowledge(entry,aspect,language);
-      if(value)return (labels[aspect]||"Info")+":\n"+value;
+      if(value)return (labels[aspect]||"Info")+":\n"+value+"\n\n"+formatKnowledgeSources(place,language);
       return noVerifiedAspect(aspect,language);
     }
     const summary=localizedKnowledge(entry,"summary",language);
@@ -1467,6 +1467,7 @@
     const lines=[];
     if(summary)lines.push(summary);
     if(!aspect&&history&&history!==summary)lines.push(history);
+    if(lines.length)lines.push(formatKnowledgeSources(place,language));
     return lines.join("\n\n")||null;
   }
 

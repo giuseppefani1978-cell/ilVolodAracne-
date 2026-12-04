@@ -1,0 +1,8 @@
+# Passage du 4 décembre 2026
+Base cumulative c8890f0b5d630ba2a82dccb5dc44895c3472db4f (branche du 27 novembre), récupérée depuis GitHub après nettoyage du workspace. Main toujours 47be31086bcbbf19391e8fdef9ce2416885a6ac4. Aucun AGENTS.md dans les arbres examinés. Rapports précédents et code relus. HTML public consulté : knowledge 1.0.0, intelligence 1.1.9, module intent-v130 non chargé. Pas de test navigateur/téléphone.
+
+Faiblesse constatée : les réponses générales sur Grotta della Zinzulusa n'affichent aucune URL malgré les sources disponibles dans sa fiche. Correction dans le formateur POI : ajouter les sources aux réponses générales et thématiques existantes ; afficher les URL HTTP(S) dans la liste des références. Les réponses sans information restent inchangées. Version proposée 1.1.13 et URL correspondante préparée, sans déploiement ni modification de main ou du corpus.
+
+Nouveau test execute FR/IT/EN/ES : URL exacte appartenant à sourcesFor('zinzulusa') attendue. Même jeu avant/après : 0/4 → 4/4. Régressions : réponses 8/8, thèmes 4/4, lieux 50/50, intentions actives 18/18, module inactif 16/16. Syntaxe Node valide. Tous les résultats JSON datés sont conservés. Commande nouvelle : node tests/weekly-poi-sources.cjs.
+
+Limites : test ciblé sur un POI, présence de citation et non validation indépendante de tous les faits. Sources du corpus non revérifiées sur leurs sites ; aucune actualité externe ajoutée. Pas de gain de latence ou coût annoncé, aucun LLM appelé. Clarification hors périmètre encore générique. Prochaine priorité : améliorer cette clarification et tester l'absence de connaissances, ainsi que l'attribution précise des sources pour plusieurs POI.
