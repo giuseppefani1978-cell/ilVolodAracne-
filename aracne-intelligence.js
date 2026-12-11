@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const VERSION = "1.1.13";
+  const VERSION = "1.1.14";
 
   const LANGS = [
     "it",
@@ -723,22 +723,22 @@
 
   const CONTEXT_I18N = {
     it:{
-      clarifyPlace:"Di quale luogo stai parlando?",
+      clarifyPlace:"Non riesco a identificare un luogo del mio catalogo in questa richiesta. Indica il nome completo del luogo o una città del Salento, per esempio Otranto.",
       clarifyOrigin:names=>"Vuoi partire da "+names.join(" o ")+" oppure vuoi semplicemente includerli nel percorso?",
       noContext:"Non ho ancora un luogo o un percorso di riferimento. Dimmi prima da dove vuoi partire."
     },
     fr:{
-      clarifyPlace:"De quel lieu parles-tu ?",
+      clarifyPlace:"Je ne parviens pas à identifier un lieu de mon catalogue dans cette demande. Indique le nom complet du lieu ou une ville du Salento, par exemple Otranto.",
       clarifyOrigin:names=>"Tu veux partir de "+names.join(" ou ")+" ou simplement les inclure dans le parcours ?",
       noContext:"Je n’ai pas encore de lieu ou de parcours de référence. Indique-moi d’abord d’où tu veux partir."
     },
     en:{
-      clarifyPlace:"Which place are you referring to?",
+      clarifyPlace:"I cannot identify a place from my catalogue in this request. Please give the full place name or a town in Salento, for example Otranto.",
       clarifyOrigin:names=>"Do you want to start from "+names.join(" or ")+" or simply include them in the route?",
       noContext:"I do not have a place or route in context yet. Tell me where you want to start."
     },
     es:{
-      clarifyPlace:"¿De qué lugar hablas?",
+      clarifyPlace:"No consigo identificar un lugar de mi catálogo en esta solicitud. Indica el nombre completo del lugar o una ciudad de Salento, por ejemplo Otranto.",
       clarifyOrigin:names=>"¿Quieres salir de "+names.join(" o ")+" o simplemente incluirlos en la ruta?",
       noContext:"Todavía no tengo un lugar o una ruta de referencia. Dime primero desde dónde quieres salir."
     }

@@ -1,0 +1,70 @@
+{
+  "passed": 8,
+  "total": 8,
+  "results": [
+    {
+      "lang": "fr",
+      "input": "Parle-moi de Paris",
+      "expected": "Clarification explicite de la limite du catalogue, aucune attribution ni parcours",
+      "source": "index.html:poiData (absence du lieu)",
+      "text": "Je ne parviens pas à identifier un lieu de mon catalogue dans cette demande. Indique le nom complet du lieu ou une ville du Salento, par exemple Otranto.",
+      "pass": true
+    },
+    {
+      "lang": "fr",
+      "input": "Parle-moi de Atlantide",
+      "expected": "Clarification explicite de la limite du catalogue, aucune attribution ni parcours",
+      "source": "index.html:poiData (absence du lieu)",
+      "text": "Je ne parviens pas à identifier un lieu de mon catalogue dans cette demande. Indique le nom complet du lieu ou une ville du Salento, par exemple Otranto.",
+      "pass": true
+    },
+    {
+      "lang": "it",
+      "input": "Parlami di Paris",
+      "expected": "Clarification explicite de la limite du catalogue, aucune attribution ni parcours",
+      "source": "index.html:poiData (absence du lieu)",
+      "text": "Non riesco a identificare un luogo del mio catalogo in questa richiesta. Indica il nome completo del luogo o una città del Salento, per esempio Otranto.",
+      "pass": true
+    },
+    {
+      "lang": "it",
+      "input": "Parlami di Atlantide",
+      "expected": "Clarification explicite de la limite du catalogue, aucune attribution ni parcours",
+      "source": "index.html:poiData (absence du lieu)",
+      "text": "Non riesco a identificare un luogo del mio catalogo in questa richiesta. Indica il nome completo del luogo o una città del Salento, per esempio Otranto.",
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "input": "Tell me about Paris",
+      "expected": "Clarification explicite de la limite du catalogue, aucune attribution ni parcours",
+      "source": "index.html:poiData (absence du lieu)",
+      "text": "I cannot identify a place from my catalogue in this request. Please give the full place name or a town in Salento, for example Otranto.",
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "input": "Tell me about Atlantide",
+      "expected": "Clarification explicite de la limite du catalogue, aucune attribution ni parcours",
+      "source": "index.html:poiData (absence du lieu)",
+      "text": "I cannot identify a place from my catalogue in this request. Please give the full place name or a town in Salento, for example Otranto.",
+      "pass": true
+    },
+    {
+      "lang": "es",
+      "input": "Háblame de Paris",
+      "expected": "Clarification explicite de la limite du catalogue, aucune attribution ni parcours",
+      "source": "index.html:poiData (absence du lieu)",
+      "text": "No consigo identificar un lugar de mi catálogo en esta solicitud. Indica el nombre completo del lugar o una ciudad de Salento, por ejemplo Otranto.",
+      "pass": true
+    },
+    {
+      "lang": "es",
+      "input": "Háblame de Atlantide",
+      "expected": "Clarification explicite de la limite du catalogue, aucune attribution ni parcours",
+      "source": "index.html:poiData (absence du lieu)",
+      "text": "No consigo identificar un lugar de mi catálogo en esta solicitud. Indica el nombre completo del lugar o una ciudad de Salento, por ejemplo Otranto.",
+      "pass": true
+    }
+  ]
+}

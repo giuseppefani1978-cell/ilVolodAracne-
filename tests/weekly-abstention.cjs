@@ -1,0 +1,10 @@
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const root=path.resolve(__dirname,'..');
+const context=vm.createContext({window:{},document:{querySelector:()=>null,getElementById:()=>null,querySelectorAll:()=>[]},console:{info(){},warn(){}},setTimeout,clearTimeout});
+for(const file of ['aracne-knowledge.js','aracne-intelligence.js'])vm.runInContext(fs.readFileSync(path.join(root,file),'utf8'),context);
+const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const places=JSON.parse(html.match(/const poiData = (\[.*?\]);/s)[1]);
+let language='fr',routeCalls=0;
+const engine=context.window.AracneIntelligence;
+engine.connect({getLanguage:()=>language,getVoiceLanguage:()=>language,getPlaces:()=>places,createRouteFromText:async()=>{routeCalls++;return {ok:true,selected:[]}}});
+(async()=>{const results=[];for(const [lang,prefix,word] of [['fr','Parle-moi de','catalogue'],['it','Parlami di','catalogo'],['en','Tell me about','catalogue'],['es','Háblame de','catálogo']]){for(const name of ['Paris','Atlantide']){language=lang;engine.resetContext();routeCalls=0;const input=prefix+' '+name;const r=await engine.execute(input);results.push({lang,input,expected:'Clarification explicite de la limite du catalogue, aucune attribution ni parcours',source:'index.html:poiData (absence du lieu)',text:r.text,pass:r.intent==='clarify'&&r.text.includes(word)&&!(r.places?.length)&&routeCalls===0});}}console.log(JSON.stringify({passed:results.filter(x=>x.pass).length,total:results.length,results},null,2));process.exitCode=results.every(x=>x.pass)?0:1;})();

@@ -1,0 +1,70 @@
+{
+  "passed": 0,
+  "total": 8,
+  "results": [
+    {
+      "lang": "fr",
+      "input": "Parle-moi de Paris",
+      "expected": "Clarification explicite de la limite du catalogue, aucune attribution ni parcours",
+      "source": "index.html:poiData (absence du lieu)",
+      "text": "De quel lieu parles-tu ?",
+      "pass": false
+    },
+    {
+      "lang": "fr",
+      "input": "Parle-moi de Atlantide",
+      "expected": "Clarification explicite de la limite du catalogue, aucune attribution ni parcours",
+      "source": "index.html:poiData (absence du lieu)",
+      "text": "De quel lieu parles-tu ?",
+      "pass": false
+    },
+    {
+      "lang": "it",
+      "input": "Parlami di Paris",
+      "expected": "Clarification explicite de la limite du catalogue, aucune attribution ni parcours",
+      "source": "index.html:poiData (absence du lieu)",
+      "text": "Di quale luogo stai parlando?",
+      "pass": false
+    },
+    {
+      "lang": "it",
+      "input": "Parlami di Atlantide",
+      "expected": "Clarification explicite de la limite du catalogue, aucune attribution ni parcours",
+      "source": "index.html:poiData (absence du lieu)",
+      "text": "Di quale luogo stai parlando?",
+      "pass": false
+    },
+    {
+      "lang": "en",
+      "input": "Tell me about Paris",
+      "expected": "Clarification explicite de la limite du catalogue, aucune attribution ni parcours",
+      "source": "index.html:poiData (absence du lieu)",
+      "text": "Which place are you referring to?",
+      "pass": false
+    },
+    {
+      "lang": "en",
+      "input": "Tell me about Atlantide",
+      "expected": "Clarification explicite de la limite du catalogue, aucune attribution ni parcours",
+      "source": "index.html:poiData (absence du lieu)",
+      "text": "Which place are you referring to?",
+      "pass": false
+    },
+    {
+      "lang": "es",
+      "input": "Háblame de Paris",
+      "expected": "Clarification explicite de la limite du catalogue, aucune attribution ni parcours",
+      "source": "index.html:poiData (absence du lieu)",
+      "text": "¿De qué lugar hablas?",
+      "pass": false
+    },
+    {
+      "lang": "es",
+      "input": "Háblame de Atlantide",
+      "expected": "Clarification explicite de la limite du catalogue, aucune attribution ni parcours",
+      "source": "index.html:poiData (absence du lieu)",
+      "text": "¿De qué lugar hablas?",
+      "pass": false
+    }
+  ]
+}
