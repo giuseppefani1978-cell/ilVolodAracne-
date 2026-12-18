@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const VERSION = "1.1.14";
+  const VERSION = "1.1.15";
 
   const LANGS = [
     "it",
@@ -2724,7 +2724,7 @@
     const specificPlaces=exactNamedPlaces(text);
     let territories=territoryMatches(text,language);
     const territoryFollowup=
-      !!knowledgeAspect
+      (!!knowledgeAspect && !/(?:histoire|storia|history|historia)\s+(?:de|di|of|about)\b/.test(n))
       ||
       hasAny(n,ctx.nearby||[])
       ||

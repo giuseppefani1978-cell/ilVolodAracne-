@@ -1,0 +1,10 @@
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const root=path.resolve(__dirname,'..');
+const context=vm.createContext({window:{},document:{querySelector:()=>null,getElementById:()=>null,querySelectorAll:()=>[]},console:{info(){},warn(){}},setTimeout,clearTimeout});
+for(const file of ['aracne-knowledge.js','aracne-intelligence.js'])vm.runInContext(fs.readFileSync(path.join(root,file),'utf8'),context);
+const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const places=JSON.parse(html.match(/const poiData = (\[.*?\]);/s)[1]);
+let language='fr',routeCalls=0;
+const engine=context.window.AracneIntelligence;
+engine.connect({getLanguage:()=>language,getVoiceLanguage:()=>language,getPlaces:()=>places,createRouteFromText:async()=>{routeCalls++;return {ok:true,selected:[]}}});
+(async()=>{const results=[];for(const [lang,prefix,q] of [['fr','Parle-moi de','Raconte-moi l’histoire de Paris'],['it','Parlami di','Raccontami la storia di Paris'],['en','Tell me about','Tell me the history of Paris'],['es','Háblame de','Cuéntame la historia de Paris']]){language=lang;engine.resetContext();await engine.execute(prefix+' Otranto');const r=await engine.execute(q);results.push({lang,input:q,setup:prefix+' Otranto',expected:'Ne pas répondre avec les connaissances d’Otranto',text:r.text,pass:!r.text.includes('1480')&&!r.text.includes('italia.it')});}console.log(JSON.stringify({passed:results.filter(x=>x.pass).length,total:results.length,results},null,2));process.exitCode=results.every(x=>x.pass)?0:1;})();

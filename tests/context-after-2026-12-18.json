@@ -1,0 +1,38 @@
+{
+  "passed": 4,
+  "total": 4,
+  "results": [
+    {
+      "lang": "fr",
+      "input": "Raconte-moi l’histoire de Paris",
+      "setup": "Parle-moi de Otranto",
+      "expected": "Ne pas répondre avec les connaissances d’Otranto",
+      "text": "Je ne parviens pas à identifier un lieu de mon catalogue dans cette demande. Indique le nom complet du lieu ou une ville du Salento, par exemple Otranto.",
+      "pass": true
+    },
+    {
+      "lang": "it",
+      "input": "Raccontami la storia di Paris",
+      "setup": "Parlami di Otranto",
+      "expected": "Ne pas répondre avec les connaissances d’Otranto",
+      "text": "Non riesco a identificare un luogo del mio catalogo in questa richiesta. Indica il nome completo del luogo o una città del Salento, per esempio Otranto.",
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "input": "Tell me the history of Paris",
+      "setup": "Tell me about Otranto",
+      "expected": "Ne pas répondre avec les connaissances d’Otranto",
+      "text": "I cannot identify a place from my catalogue in this request. Please give the full place name or a town in Salento, for example Otranto.",
+      "pass": true
+    },
+    {
+      "lang": "es",
+      "input": "Cuéntame la historia de Paris",
+      "setup": "Háblame de Otranto",
+      "expected": "Ne pas répondre avec les connaissances d’Otranto",
+      "text": "No consigo identificar un lugar de mi catálogo en esta solicitud. Indica el nombre completo del lugar o una ciudad de Salento, por ejemplo Otranto.",
+      "pass": true
+    }
+  ]
+}
